@@ -1,0 +1,225 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#111111" />
+    <title>ICARUS CLO. — Helios Polo & Oracle Tee</title>
+    <meta
+      name="description"
+      content="Explore the Helios Polo, Oracle Tee, Ascent Hoodie and Axis cropped tee by ICARUS CLO. and watch the Built to Ascend campaign film."
+    />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <main>
+      <section class="hero" id="drop" aria-label="Drop 01">
+        <div class="sky"></div>
+        <header>
+          <a href="#drop" class="brand"
+            ><img src="assets/mark.png" alt="ICARUS CLO."
+          /></a>
+          <nav>
+            <a href="#editions">New arrivals</a
+            ><a href="#collection">Collection</a><a href="#about">About</a>
+          </nav>
+          <button class="play"><span></span>Play film</button>
+        </header>
+        <h1><span>ICARUS</span><sup>®</sup></h1>
+        <div class="float">
+          <button
+            class="garment"
+            aria-label="Reveal blossom pink"
+            aria-pressed="false"
+          >
+            <img
+              class="ash"
+              src="assets/ash.webp"
+              alt="Ascent hoodie in washed gray, back view"
+              fetchpriority="high"
+            />
+            <img
+              class="rose"
+              src="assets/rose.webp"
+              alt="Blossom pink colorway"
+            />
+            <img
+              class="front"
+              src="assets/front.webp"
+              alt="Gray hoodie, front view"
+            />
+          </button>
+        </div>
+        <div class="intro">
+          <div class="label"><i></i> Collection 01</div>
+          <h2>Ascent Hoodie</h2>
+          <a class="pill" href="#editions">Explore drop <b></b></a>
+        </div>
+        <a href="#editions" class="scroll" aria-label="Scroll to collection"
+          ><b></b
+        ></a>
+        <div class="controls">
+          <span class="count" aria-live="polite">01</span
+          ><span class="line"></span>02
+          <button aria-label="Previous view"><b></b></button
+          ><button aria-label="Next view"><b></b></button>
+        </div>
+      </section>
+      <section id="editions" aria-label="New arrivals">
+        <article class="edition polo">
+          <div class="art" aria-hidden="true"></div>
+          <div class="edition-top">
+            <span class="label">01 / 02</span
+            ><button class="enlarge" aria-label="Enlarge Helios Polo">
+              <b></b>
+            </button>
+          </div>
+          <button class="turn" aria-label="Turn Helios Polo around">
+            <img
+              loading="lazy"
+              src="assets/polo-front.webp"
+              alt="Helios Polo front"
+            /><img
+              loading="lazy"
+              src="assets/polo-back.webp"
+              alt="Helios Polo back"
+            />
+          </button>
+          <div class="edition-bottom">
+            <h2>Helios Polo</h2>
+            <div class="sides">
+              <button aria-pressed="true" data-face="front">front</button
+              ><button aria-pressed="false" data-face="back">back</button>
+            </div>
+          </div>
+        </article>
+        <article class="edition eyes">
+          <div class="art" aria-hidden="true"></div>
+          <div class="edition-top">
+            <span class="label">02 / 02</span
+            ><button class="enlarge" aria-label="Enlarge Oracle Tee">
+              <b></b>
+            </button>
+          </div>
+          <button class="turn" aria-label="Turn Oracle Tee around">
+            <img
+              loading="lazy"
+              src="assets/eyes-back.webp"
+              alt="Oracle Tee back"
+            /><img
+              loading="lazy"
+              src="assets/eyes-front.webp"
+              alt="Oracle Tee front"
+            />
+          </button>
+          <div class="edition-bottom">
+            <h2>Oracle Tee</h2>
+            <div class="sides">
+              <button aria-pressed="false" data-face="front">front</button
+              ><button aria-pressed="true" data-face="back">back</button>
+            </div>
+          </div>
+        </article>
+      </section>
+      <section id="collection">
+        <div class="head">
+          <h2>The Ascent</h2>
+          <a href="#tees" class="label">Axis Tee ↓</a>
+        </div>
+        <div class="gallery">
+          <button data-view="front">
+            <img src="assets/front.webp" alt="Washed gray front" /><span
+              >Front</span
+            ><em></em>
+          </button>
+          <button data-view="ash">
+            <img src="assets/ash.webp" alt="Washed gray back" /><span>Back</span
+            ><em></em>
+          </button>
+          <button data-view="print">
+            <img src="assets/ash.webp" alt="Blossom lettering detail" /><span
+              >Detail</span
+            ><em></em>
+          </button>
+        </div>
+      </section>
+      <section id="tees" aria-label="Axis tee color comparison">
+        <div class="stage">
+          <div class="tee black">
+            <img
+              loading="lazy"
+              src="assets/black.webp"
+              alt="Black boxy cropped Axis tee"
+            />
+            <h2>Axis Tee</h2>
+            <span class="label">Boxy / Cropped</span>
+          </div>
+          <div class="tee white">
+            <img
+              loading="lazy"
+              src="assets/white.webp"
+              alt="White boxy cropped Axis tee"
+            />
+            <h2>Axis Tee</h2>
+            <span class="label">Boxy / Cropped</span>
+          </div>
+          <div class="divider"><span>‹ &nbsp; ›</span></div>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            aria-label="Compare white and black tees"
+          />
+        </div>
+        <div class="type">
+          <button data-type="" aria-pressed="true">Classic</button
+          ><button data-type="-script" aria-pressed="false">Script</button>
+        </div>
+        <div class="options">
+          <button data-split="0">Black</button
+          ><button data-split="50" aria-pressed="true">Compare</button
+          ><button data-split="100">White</button>
+        </div>
+      </section>
+      <section id="campaign" aria-label="Built to Ascend campaign">
+        <video
+          id="reel"
+          poster="assets/still.webp"
+          muted
+          playsinline
+          loop
+          preload="none"
+          src="assets/ascent.mp4"
+        ></video>
+        <div class="film-controls">
+          <button id="pause">Play</button
+          ><button class="expand">Full film <b></b></button>
+        </div>
+      </section>
+      <footer id="about">
+        <div class="label"><i></i> ICARUS CLO. &nbsp; / &nbsp; Est. 2026</div>
+        <h2>Rise above.<br /><span>Remain grounded.</span></h2>
+        <div class="foot">
+          <a class="brand" href="#drop"
+            ><img src="assets/mark.png" alt="Icarus" /></a
+          ><a href="#collection">Collection</a
+          ><a href="#drop">Back to top <b></b></a>
+        </div>
+      </footer>
+    </main>
+    <dialog aria-label="Campaign film or product close-up">
+      <button class="close" aria-label="Close"></button>
+      <video
+        controls
+        playsinline
+        preload="none"
+        src="assets/ascent.mp4"
+      ></video>
+      <div class="detail">
+        <img alt="" /><button aria-label="Next detail"><b></b></button>
+      </div>
+    </dialog>
+  </body>
+</html>
