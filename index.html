@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width,initial-scale=1,viewport-fit=cover"
+    />
+    <title>ICARUS CLO. — The Collection</title>
+    <meta
+      name="description"
+      content="Explore ICARUS CLO. streetwear. Discover ten pieces including the Ascent and Heaven’s Descent hoodies, Fallen in Bloom and Helios polos, graphic tees and long sleeves."
+    />
+    <meta name="theme-color" content="#0d0d0d" />
+    <meta property="og:title" content="ICARUS CLO. — The Collection" />
+    <meta property="og:type" content="website" />
+    <meta
+      property="og:description"
+      content="From Sunbound to Ascent. Explore the collection, lookbook and film."
+    />
+    <link rel="icon" href="assets/star.svg" type="image/svg+xml" />
+    <link rel="preload" as="image" href="assets/dusk.webp" />
+    <link rel="stylesheet" href="styles.css" />
+    <script src="collection.js" defer></script>
+    <script src="script.js" defer></script>
+    <script src="atmosphere.js" defer></script>
+  </head>
+  <body>
+    <svg class="symbols" aria-hidden="true" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M2.5 12h19m-8-8 8 8-8 8" />
+      </symbol>
+      <symbol id="diagonal" viewBox="0 0 24 24">
+        <path d="M4 20 20 4M6 4h14v14" />
+      </symbol>
+      <symbol id="heart" viewBox="0 0 24 24">
+        <path
+          d="M12 21S2 14.8 2 8.9C2 3.1 9 1.2 12 6.4 15 1.2 22 3.1 22 8.9 22 14.8 12 21 12 21Z"
+        />
+      </symbol>
+      <symbol id="cross" viewBox="0 0 24 24">
+        <path d="m5 5 14 14M5 19 19 5" />
+      </symbol>
+      <symbol id="rotate" viewBox="0 0 24 24">
+        <path
+          d="M7 17c-3.1-.9-5-2.8-5-5 0-3.2 4.5-5.7 10-5.7S22 8.8 22 12c0 3.1-4.3 5.6-9.7 5.7m3.2-3.6-3.6 3.6 3.6 3.4"
+        />
+      </symbol>
+      <symbol id="magnify" viewBox="0 0 24 24">
+        <circle cx="10.5" cy="10.5" r="7.5" />
+        <path d="m16 16 5 5M7 10.5h7M10.5 7v7" />
+      </symbol>
+      <symbol id="spark" viewBox="0 0 24 24">
+        <path
+          fill="currentColor"
+          stroke="none"
+          d="M12 0c.9 8.8 1.8 10.8 12 12-10.2 1.2-11.1 3.2-12 12C11 15.2 10 13.2 0 12 10 10.8 11 8.8 12 0Z"
+        />
+      </symbol>
+    </svg>
+    <a class="skip" href="#collection">Skip to collection</a>
+    <header class="site-head" id="header">
+      <a href="#drop" class="brand" aria-label="Icarus home"
+        ><img src="assets/mark.png" width="460" height="171" alt="ICARUS CLO."
+      /></a>
+      <nav aria-label="Main">
+        <a href="#collection">Collection</a><a href="#lookbook">Lookbook</a
+        ><a href="#about">About</a>
+      </nav>
+      <div class="head-actions">
+        <button class="film-link" data-film>
+          <i class="play-icon"></i>Play film
+        </button>
+        <button
+          class="saved-link"
+          aria-label="Saved pieces"
+          aria-haspopup="dialog"
+        >
+          <svg><use href="#heart" /></svg><span hidden></span>
+        </button>
+        <button
+          class="menu-link"
+          aria-haspopup="dialog"
+          aria-label="Open navigation"
+        >
+          <svg viewBox="0 0 24 24"><path d="M1 8h22M1 16h22" /></svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section
+        id="drop"
+        class="hero"
+        aria-label="Featured pieces"
+        aria-roledescription="carousel"
+      >
+        <div class="weather" aria-hidden="true"></div>
+        <div class="haze" aria-hidden="true"></div>
+        <canvas id="dust" aria-hidden="true"></canvas>
+        <h1><span>ICARUS</span><sup>®</sup></h1>
+        <div class="plumes" aria-hidden="true">
+          <i></i><i></i><i></i><i></i><i></i>
+        </div>
+        <div class="centerpiece">
+          <div class="float">
+            <button
+              class="hero-item"
+              aria-label="Reveal blossom pink"
+              aria-pressed="false"
+            >
+              <span class="hero-layers" data-id="ascent" data-face="back">
+                <img
+                  id="lead"
+                  src="assets/items/ascent-back.webp"
+                  alt="Ascent hoodie, washed ash, back"
+                  width="554"
+                  height="560"
+                  fetchpriority="high"
+                  draggable="false"
+                />
+                <img
+                  class="bloom"
+                  src="assets/items/rose-back.webp"
+                  alt=""
+                  width="554"
+                  height="560"
+                  fetchpriority="low"
+                  draggable="false"
+                />
+              </span>
+            </button>
+          </div>
+        </div>
+        <div class="hero-info">
+          <div class="eyebrow">
+            <svg><use href="#spark" /></svg
+            ><span id="drop-caption">Drop 01</span>
+          </div>
+          <h2>
+            <button id="lead-name" aria-haspopup="dialog">Ascent Hoodie</button>
+          </h2>
+          <a class="cta" href="#collection"
+            >Explore collection <svg><use href="#diagonal" /></svg
+          ></a>
+        </div>
+        <button class="spin" title="Turn garment">
+          <svg><use href="#rotate" /></svg><span>Flip</span>
+        </button>
+        <div class="hero-controls">
+          <div class="stepper" aria-hidden="true">
+            <span>01</span><i></i><span>10</span>
+          </div>
+          <button class="round prev" aria-label="Previous piece">
+            <svg><use href="#arrow" /></svg>
+          </button>
+          <button class="round next" aria-label="Next piece">
+            <svg><use href="#arrow" /></svg>
+          </button>
+        </div>
+        <span class="sr" aria-live="polite" id="announce"></span>
+      </section>
+      <div id="editions"></div>
+      <section
+        id="collection"
+        class="paper section"
+        aria-labelledby="catalog-title"
+      >
+        <div class="section-title enter">
+          <h2 id="catalog-title">Collection<sup>10</sup></h2>
+          <div class="density" aria-label="Grid size">
+            <button aria-label="Compact grid" aria-pressed="true">
+              <svg viewBox="0 0 24 24">
+                <path
+                  d="M2 2h4v4H2zm8 0h4v4h-4zm8 0h4v4h-4zM2 10h4v4H2zm8 0h4v4h-4zm8 0h4v4h-4zM2 18h4v4H2zm8 0h4v4h-4zm8 0h4v4h-4z"
+                />
+              </svg>
+            </button>
+            <button aria-label="Large grid" aria-pressed="false">
+              <svg viewBox="0 0 24 24">
+                <path d="M2 2h8v8H2zm12 0h8v8h-8zM2 14h8v8H2zm12 0h8v8h-8z" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="filters" role="group" aria-label="Filter collection">
+          <button data-group="all" aria-pressed="true">All</button>
+          <button data-group="hoodies" aria-pressed="false">Hoodies</button>
+          <button data-group="long" aria-pressed="false">Long sleeves</button>
+          <button data-group="short" aria-pressed="false">
+            Tees &amp; polos
+          </button>
+        </div>
+        <div class="catalog"></div>
+        <noscript
+          >Enable JavaScript to use the interactive collection.</noscript
+        >
+      </section>
+      <section id="lookbook" class="section" aria-labelledby="look-title">
+        <div class="section-title enter">
+          <h2 id="look-title">Lookbook</h2>
+          <div class="look-actions">
+            <button class="round prev" aria-label="Previous look">
+              <svg><use href="#arrow" /></svg>
+            </button>
+            <button class="round next" aria-label="Next look">
+              <svg><use href="#arrow" /></svg>
+            </button>
+          </div>
+        </div>
+        <div class="looks" tabindex="0" aria-label="Campaign photographs"></div>
+        <div class="rail"><i></i></div>
+      </section>
+      <section id="tees" class="compare" aria-label="Compare Axis tee colors">
+        <div class="stage">
+          <div class="axis dark">
+            <img
+              src="assets/items/black-front.webp"
+              alt="Black Axis tee"
+              loading="lazy"
+            />
+            <h2>Axis Tee</h2>
+          </div>
+          <div class="axis light">
+            <img
+              src="assets/items/white-front.webp"
+              alt="White Axis tee"
+              loading="lazy"
+            />
+            <h2 aria-hidden="true">Axis Tee</h2>
+          </div>
+          <div class="seam">
+            <span
+              ><svg viewBox="0 0 28 24">
+                <path d="m9 6-6 6 6 6m10-12 6 6-6 6" /></svg
+            ></span>
+          </div>
+          <input
+            type="range"
+            min="0"
+            max="100"
+            value="50"
+            aria-label="White and black comparison"
+          />
+        </div>
+        <div class="segment printing" role="group" aria-label="Axis Tee view">
+          <button data-axis="front" aria-pressed="true">Front</button
+          ><button data-axis="back" aria-pressed="false">Back</button>
+        </div>
+        <div class="segment split">
+          <button data-pct="0">Black</button
+          ><button data-pct="50">Compare</button
+          ><button data-pct="100">White</button>
+        </div>
+      </section>
+      <section id="campaign" aria-label="Built to Ascend campaign film">
+        <video
+          id="reel"
+          poster="assets/still.webp"
+          muted
+          playsinline
+          loop
+          preload="none"
+          src="assets/ascent.mp4"
+          aria-label="Ascent hoodie campaign"
+        ></video>
+        <div class="film-actions">
+          <button id="pause">Play</button
+          ><button data-film>
+            Full film <svg><use href="#diagonal" /></svg>
+          </button>
+        </div>
+      </section>
+    </main>
+    <footer id="about">
+      <div class="eyebrow">
+        <svg><use href="#spark" /></svg> Icarus Clo. &nbsp; / &nbsp; Est. 2026
+      </div>
+      <h2 class="enter">
+        The sea remembers my fall.<br /><em>I remember the sky.</em>
+      </h2>
+      <div class="bottom">
+        <a href="#drop" class="brand"
+          ><img src="assets/mark.png" alt="Icarus home"
+        /></a>
+        <a href="#collection">Collection</a><a href="#lookbook">Lookbook</a>
+        <a href="#drop"
+          >Back to top <svg><use href="#arrow" /></svg
+        ></a>
+      </div>
+    </footer>
+    <dialog class="drawer" aria-labelledby="drawer-title">
+      <div class="drawer-top">
+        <h2 id="drawer-title">Saved</h2>
+        <button class="round close" aria-label="Close">
+          <svg><use href="#cross" /></svg>
+        </button>
+      </div>
+      <div class="drawer-content"></div>
+    </dialog>
+    <dialog class="viewer" aria-labelledby="piece-title">
+      <div class="viewer-actions">
+        <button
+          class="round copy-link"
+          title="Copy product link"
+          aria-label="Copy product link"
+          hidden
+        >
+          <svg viewBox="0 0 24 24">
+            <path
+              d="m9 15 6-6M7 12l-2 2a4 4 0 0 0 6 6l3-3m3-5 2-2a4 4 0 0 0-6-6l-3 3"
+            />
+          </svg></button
+        ><span role="status"></span
+        ><button class="round close" aria-label="Close product">
+          <svg><use href="#cross" /></svg>
+        </button>
+      </div>
+      <div class="viewer-body">
+        <div class="display">
+          <button class="focus-image" aria-label="Zoom in" aria-pressed="false">
+            <img alt="" />
+          </button>
+          <button class="zoom round" aria-label="Zoom in">
+            <svg><use href="#magnify" /></svg>
+          </button>
+          <div class="segment views"></div>
+        </div>
+        <aside>
+          <div class="eyebrow">
+            <svg><use href="#spark" /></svg><span></span>
+          </div>
+          <h2 id="piece-title"></h2>
+          <p class="tone"></p>
+          <p class="verse"></p>
+          <div class="variants"></div>
+          <input
+            type="text"
+            readonly
+            aria-label="Product link"
+            hidden
+            class="link-field"
+          />
+          <button class="save-full cta"></button>
+          <div class="pager">
+            <button class="prev" aria-label="Previous product">
+              <svg><use href="#arrow" /></svg></button
+            ><span></span
+            ><button class="next" aria-label="Next product">
+              <svg><use href="#arrow" /></svg>
+            </button>
+          </div>
+        </aside>
+      </div>
+    </dialog>
+    <dialog class="cinema" aria-label="Built to Ascend">
+      <button class="round close" aria-label="Close film">
+        <svg><use href="#cross" /></svg>
+      </button>
+      <video
+        controls
+        playsinline
+        preload="none"
+        src="assets/ascent.mp4"
+        aria-label="Ascent Hoodie campaign with sound"
+      ></video>
+    </dialog>
+    <div class="notice" role="status"></div>
+  </body>
+</html>
